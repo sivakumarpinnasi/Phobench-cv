@@ -50,3 +50,6 @@ Thumbs.db
 
 # Experiment outputs
 results/
+
+# Local release testing (do not push)
+local_test/
