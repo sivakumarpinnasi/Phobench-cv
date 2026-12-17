@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "phobench-cv"
-version = "0.1.1"
+version = "0.1.2"
 description = "Open-source scientific Python framework for reproducible noise sensitivity benchmarking of continuous-variable photonic quantum circuits."
 readme = "README.md"
 license = { text = "Apache-2.0" }

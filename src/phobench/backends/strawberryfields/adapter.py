@@ -29,7 +29,7 @@ class StrawberryFieldsBackend(Backend):
         try:
             sf = _import_sf()
             version = getattr(sf, "__version__", "unknown")
-        except BackendError:
+        except Exception:
             version = "not-installed"
         return BackendCapabilities(
             name="strawberryfields",

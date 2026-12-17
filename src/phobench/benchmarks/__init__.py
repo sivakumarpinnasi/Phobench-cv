@@ -21,6 +21,9 @@ class Benchmark:
     measurement: str
     default_parameters: dict[str, Any] = field(default_factory=dict)
     reference_distribution: dict[str, float] | None = None
+    physical_architecture: Literal["photonic", "superconducting", "trapped_ion", "universal"] = "photonic"
+    quantum_representation: Literal["gaussian_cv", "fock", "qubit"] = "fock"
+    experimental_task: Literal["sampling", "characterization", "state_preparation", "channel_validation"] = "sampling"
 
     @classmethod
     def load(cls, name: str) -> Benchmark:

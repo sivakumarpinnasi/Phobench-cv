@@ -149,9 +149,23 @@ When you call `experiment.export(target=..., output_dir=...)`, PhoBench-CV gener
 
 ## Documentation
 
+- [Complete End-to-End Guide](docs/PHOBENCH_CV_COMPLETE_GUIDE.md)
 - [User & Developer Guide](docs/USER_GUIDE.md)
+- [Research References](RESEARCH_REFERENCES.md)
 - [Product Requirements Document (PRD) & Technical Requirements Specification (TRS)](docs/PRD.md)
 - [Implementation Status](IMPLEMENTATION_STATUS.md)
+
+## Research References
+
+PhoBench-CV's validation and characterization modules are grounded in peer-reviewed quantum optics and benchmarking literature, including:
+
+- **Mezher & Mansfield (2022):** *Assessing the quality of near-term photonic quantum devices* ([arXiv:2202.04735](https://arxiv.org/abs/2202.04735))
+- **Correa Anguita et al. (2025):** *Experimental validation of boson sampling using detector binning* ([DOI:10.1088/2058-9565/adecbc](https://doi.org/10.1088/2058-9565/adecbc))
+- **Binned-detector probability distributions for GBS validation (2025):** ([DOI:10.1103/jqvf-pm1r](https://doi.org/10.1103/jqvf-pm1r))
+- **Gandhari et al. (2024):** *Precision Bounds on CV State Tomography Using Classical Shadows* ([DOI:10.1103/PRXQuantum.5.010346](https://doi.org/10.1103/PRXQuantum.5.010346))
+- **Learning quantum states of continuous-variable systems (2025):** *Nature Physics* ([Link](https://www.nature.com/articles/s41567-025-03086-2))
+
+See [RESEARCH_REFERENCES.md](RESEARCH_REFERENCES.md) for the full list.
 
 ## Attribution
 

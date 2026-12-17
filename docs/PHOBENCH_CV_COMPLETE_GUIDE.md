@@ -176,7 +176,13 @@ phobench validate ./ojanvu_experiment/config.yaml
 
 ---
 
-## 10. Credits & License
+## 10. Research References
+
+See [RESEARCH_REFERENCES.md](../RESEARCH_REFERENCES.md) for the peer-reviewed literature guiding PhoBench-CV's photonic validation, detector binning, and CV characterization modules.
+
+---
+
+## 11. Credits & License
 
 - **Lead Developer:** Pinnasi Sivakumar (Quantum Application and Algorithm Developer)
 - **Organization:** OJANVU Quantum Labs (developed with the support of OJANVU Quantum Labs)
