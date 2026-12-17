@@ -29,6 +29,10 @@ def test_all_adapters_registered() -> None:
         ("qiskit", "bell_sampling", "from qiskit import QuantumCircuit"),
         ("braket", "bell_sampling", "from braket.aws import AwsDevice"),
         ("ojanvu", "bell_sampling", "from ojanvu import Client"),
+        ("ojanvu", "ghz_sampling", "from ojanvu import Client"),
+        ("perceval", "hong_ou_mandel", "import perceval as pcvl"),
+        ("strawberryfields", "coherent_displacement", "import strawberryfields as sf"),
+        ("piquasso", "cat_state_prep", "import piquasso as pq"),
     ],
 )
 def test_adapter_export_generates_valid_python(
