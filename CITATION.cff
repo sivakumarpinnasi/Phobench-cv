@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use PhoBench-CV in your research, please cite it as below."
+title: "PhoBench-CV: An Open-Source Framework for Reproducible Noise Sensitivity Benchmarking of Continuous-Variable Photonic Quantum Circuits"
+type: software
+authors:
+  - family-names: "Pinnasi"
+    given-names: "Sivakumar"
+    affiliation: "OJANVU Quantum Labs"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/ojanvu-quantum-labs/phobench-cv"
+keywords:
+  - photonic quantum computing
+  - continuous-variable
+  - quantum benchmarking
+  - optical loss
+  - reproducibility
